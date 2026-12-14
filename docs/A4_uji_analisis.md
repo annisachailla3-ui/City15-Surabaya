@@ -119,5 +119,19 @@ Bukti: A4_04_download.png
 
 ## 6. Cek silang dengan SQL (Anggota 2)
 
-Query ST_DWithin pada titik -7.27959, 112.79457, radius 1000 m.
-Hasil SQL: (menunggu Aisyah) | Hasil aplikasi: 70 | Sama? (Ya/Tidak):
+Query ST_DWithin dijalankan Anggota 2 (Aisyah) di pgAdmin pada database city15, titik
+-7.27959, 112.79457, radius 1000 m, semua kategori. Titik diubah ke EPSG:32749 dengan
+ST_Transform sebelum ST_DWithin.
+
+| Kategori     | SQL (pgAdmin) | Aplikasi |
+|--------------|---------------|----------|
+| Kuliner      | 7             | 7        |
+| Belanja      | 1             | 1        |
+| Kesehatan    | 0             | 0        |
+| Pendidikan   | 13            | 13       |
+| Rekreasi     | 41            | 41       |
+| Transportasi | 8             | 8        |
+| Total        | 70            | 70       |
+
+Hasil SQL sama dengan aplikasi, baik total maupun rincian per kategori. Kesehatan tidak
+muncul sebagai baris di hasil SQL karena jumlahnya 0. Hasil: OK.
