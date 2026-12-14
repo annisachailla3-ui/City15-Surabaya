@@ -1,7 +1,7 @@
 # Uji fitur City15 Analysis (Anggota 4)
 
 Tanggal uji: 14 Desember 2026
-Penguji: Shelma (A4)
+Penguji: Annisa (A4)
 Database: city15, hasil restore city15_v1.dump (Anggota 2)
 Aplikasi: Streamlit lokal (localhost:8501), halaman City15 Analysis
 
