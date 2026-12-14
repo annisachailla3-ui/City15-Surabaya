@@ -1,0 +1,13 @@
+streamlit
+folium
+streamlit-folium
+geopandas
+shapely
+pyogrio
+pandas
+sqlalchemy
+psycopg[binary]
+geoalchemy2
+python-dotenv
+requests
+owslib
