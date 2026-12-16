@@ -40,6 +40,17 @@ st.markdown(
 .c15-status p {margin:.3rem 0 0 0; color:#5E6F66; font-size:.86rem;}
 .c15-tab th, .c15-tab td {border-left:none !important; border-right:none !important; border-top:none !important;}
 .c15-tab tr {border:none !important;}
+[class*="st-key-c15unduh"] [data-baseweb="tag"] {background:#205B47 !important; border-radius:999px !important;}
+[class*="st-key-c15unduh"] [data-baseweb="tag"] span {color:#fff !important;}
+[class*="st-key-c15unduh"] [data-baseweb="tag"] svg {fill:#CBD8C6 !important;}
+.c15-hero {background:linear-gradient(135deg,#143F31 0%,#205B47 60%,#2E7A60 100%); border-radius:28px;
+  padding:1.8rem 2rem; margin-top:1.4rem; color:#E3EDDB; position:relative; overflow:hidden;}
+.c15-hero .top {display:flex; justify-content:space-between; align-items:center;}
+.c15-hero .pill {background:#2E7A60; color:#fff; border-radius:999px; padding:.25rem .9rem; font-size:.78rem; font-weight:600;}
+.c15-hero .yr {font-weight:600; font-size:.85rem;}
+.c15-hero h2 {color:#fff !important; font-size:2.2rem; font-weight:700; margin:.9rem 0 .5rem 0; padding:0;}
+.c15-hero p {margin:.1rem 0; color:#E3EDDB; font-size:.9rem;}
+.c15-hero .ik {display:flex; gap:.5rem; justify-content:flex-end; margin-top:-1.4rem;}
 .st-key-dl_csv button {background:#205B47 !important; color:#fff !important; border:none !important; font-weight:700;}
 .st-key-dl_geo button {background:#fff !important; color:#205B47 !important; border:1.5px solid #205B47 !important; font-weight:700;}
 </style>
@@ -165,6 +176,15 @@ with kanan:
             st.markdown('<div class="c15-status off"><b>Layanan belum terjangkau</b><p>GeoServer belum berjalan '
                         "atau belum bisa dihubungi dari server aplikasi. Endpoint ditulis setelah diuji Anggota 5."
                         "</p></div>", unsafe_allow_html=True)
+
+ikon_hero = "".join(ui.icon(k, 34) for k in db.KATEGORI)
+st.markdown(
+    '<div class="c15-hero"><div class="top"><span class="pill">Mini Geoportal city15</span>'
+    f'<span class="yr">{datetime.date.today().year}</span></div>'
+    "<h2>Kelompok 1</h2><p>Mata Kuliah Infrastruktur Informasi Geospasial</p>"
+    f'<p>Departemen Teknik Geomatika, ITS Surabaya</p><div class="ik">{ikon_hero}</div></div>',
+    unsafe_allow_html=True,
+)
 
 st.caption(ui.ATTR)
 ui.footer()
