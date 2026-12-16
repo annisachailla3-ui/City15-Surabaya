@@ -11,3 +11,5 @@ geoalchemy2
 python-dotenv
 requests
 owslib
+folium
+streamlit-folium
